@@ -19,6 +19,7 @@ Real flight-test data from Cranfield University's Saab 340 (8 minutes around lan
 |---|---|
 | `saab_landing_sensor_spectral_analysis.ipynb` | Part 1: sensor reliability by spectral methods |
 | `saab_landing_touchdown_detection.ipynb` | Part 2: change-point detection and reconciliation |
+| `report/report_saab_340.pdf` | Report (in French) |
 
 ## Run it
 
